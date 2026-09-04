@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ChuBoyax — Web and Mobile Developer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05070B"/>
+      <stop offset="55%" stop-color="#080D16"/>
+      <stop offset="100%" stop-color="#04060A"/>
+    </linearGradient>
+
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" dur="9s" repeatCount="indefinite"
+                 values="#22D3EE;#818CF8;#F472B6;#22D3EE"/>
+      </stop>
+      <stop offset="50%" stop-color="#818CF8">
+        <animate attributeName="stop-color" dur="9s" repeatCount="indefinite"
+                 values="#818CF8;#F472B6;#22D3EE;#818CF8"/>
+      </stop>
+      <stop offset="100%" stop-color="#F472B6">
+        <animate attributeName="stop-color" dur="9s" repeatCount="indefinite"
+                 values="#F472B6;#22D3EE;#818CF8;#F472B6"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A5F3FC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DB2777" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#12202E" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="340" fill="url(#fade)"/>
+    </mask>
+
+    <filter id="soften" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#sky)"/>
+  <rect width="1200" height="340" fill="url(#grid)" mask="url(#gridMask)" opacity="0.75"/>
+
+  <g filter="url(#soften)">
+    <ellipse cx="260" cy="120" rx="300" ry="150" fill="url(#glowA)">
+      <animate attributeName="cx" dur="18s" repeatCount="indefinite" values="260;420;220;260"/>
+      <animate attributeName="cy" dur="18s" repeatCount="indefinite" values="120;180;100;120"/>
+    </ellipse>
+    <ellipse cx="900" cy="210" rx="320" ry="160" fill="url(#glowB)">
+      <animate attributeName="cx" dur="22s" repeatCount="indefinite" values="900;760;960;900"/>
+      <animate attributeName="cy" dur="22s" repeatCount="indefinite" values="210;140;230;210"/>
+    </ellipse>
+    <ellipse cx="620" cy="300" rx="280" ry="120" fill="url(#glowC)">
+      <animate attributeName="cx" dur="26s" repeatCount="indefinite" values="620;520;720;620"/>
+    </ellipse>
+  </g>
+
+  <g class="mono" fill="#38BDF8" font-size="15" letter-spacing="2.5" opacity="0">
+    <text x="72" y="82">~/ph &#183; building for browsers and phones</text>
+    <animate attributeName="opacity" dur="1.1s" begin="0.1s" fill="freeze" values="0;0.85"/>
+  </g>
+
+  <g opacity="0">
+    <text class="sans" x="70" y="186" font-size="92" font-weight="800" letter-spacing="4" fill="url(#ink)">ChuBoyax</text>
+    <animate attributeName="opacity" dur="1.2s" begin="0.25s" fill="freeze" values="0;1"/>
+  </g>
+
+  <rect x="72" y="212" width="0" height="2" fill="url(#rule)" rx="1">
+    <animate attributeName="width" dur="1.1s" begin="0.6s" fill="freeze" values="0;620"/>
+  </rect>
+
+  <g opacity="0">
+    <text class="mono" x="72" y="256" font-size="23" font-weight="600" letter-spacing="7" fill="#E2E8F0">WEB &amp; MOBILE DEVELOPER</text>
+    <animate attributeName="opacity" dur="1.1s" begin="0.9s" fill="freeze" values="0;1"/>
+  </g>
+
+  <g class="mono" font-size="14" letter-spacing="2" fill="#64748B" opacity="0">
+    <text x="74" y="292">React &#183; React Native &#183; Expo &#183; Laravel &#183; Node &#183; Tailwind</text>
+    <animate attributeName="opacity" dur="1.1s" begin="1.2s" fill="freeze" values="0;1"/>
+  </g>
+
+  <g opacity="0.9">
+    <circle cx="1128" cy="70" r="5" fill="#22D3EE">
+      <animate attributeName="opacity" dur="2.4s" repeatCount="indefinite" values="1;0.25;1"/>
+    </circle>
+    <text class="mono" x="1108" y="75" font-size="13" fill="#475569" text-anchor="end" letter-spacing="2">ONLINE</text>
+  </g>
+
+  <rect x="-260" y="0" width="260" height="340" fill="url(#scan)" opacity="0.35">
+    <animate attributeName="x" dur="7s" repeatCount="indefinite" values="-260;1200"/>
+  </rect>
+
+  <rect x="0" y="336" width="1200" height="4" fill="url(#rule)" opacity="0.9"/>
+</svg>
