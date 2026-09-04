@@ -19,7 +19,7 @@
 
 ## `01` &nbsp;About me
 
-I'm **Boyet** — a web and mobile developer from the Philippines. Most of my days are spent somewhere between a Laravel backend and a React Native screen, and I genuinely like it there.
+I'm **Boyet A. Dedal**  a web and mobile developer from the Philippines. Most of my days are spent somewhere between a Laravel backend and a React Native screen, and I genuinely like it there.
 
 I started on the web with HTML, CSS, and the kind of PHP you write before you know what a framework is. These days the work usually looks like a Laravel + Filament backend feeding a React interface, or an Expo app talking to an API I wrote the week before. Mobile came later and quietly changed how I build everything — once you have watched someone use your app on a jeepney with two bars of signal, loading states and offline handling stop being optional.
 
@@ -158,3 +158,5 @@ What I care about is simple: interfaces that feel obvious, APIs that do not surp
 <img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
+
+
