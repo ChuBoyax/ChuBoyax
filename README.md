@@ -1,9 +1,11 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Boyet</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/ba280f571e7553dac0104ef985ac8a94cb317460/images/Developer.gif" height="30" width="30" alt=""> I'm Boyet</h1>
 
 <p align="center">
-  <a href="https://github.com/ChuBoyax"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=45&lines=I+build+for+the+browser+and+the+phone.;Laravel+APIs+%2B+React+interfaces.;Expo+apps+that+survive+bad+signal.;Shipping+beats+overthinking." alt="Typing SVG" /></a>
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="80%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ChuBoyax"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=45&lines=I+build+for+the+browser+and+the+phone.;Laravel+APIs+%2B+React+interfaces.;Expo+apps+that+survive+bad+signal.;Shipping+beats+overthinking." alt="I build for the browser and the phone." /></a>
 </p>
 
 ## 📌 About Me
@@ -32,37 +34,67 @@ What I care about is simple: interfaces that feel obvious, APIs that do not surp
 | **[yaxdevthreejs](https://github.com/ChuBoyax/yaxdevthreejs)** | Experiments with 3D on the web | `Three.js` `JavaScript` |
 | **[yaxnewportfolio](https://github.com/ChuBoyax/yaxnewportfolio)** | My personal portfolio site | `HTML` `CSS` `JS` |
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ChuBoyax&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ChuBoyax's GitHub Streak" />
 </p>
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=ChuBoyax&theme=github-dark&mode=dark" alt="ChuBoyax's GitHub Stats" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ChuBoyax&theme=github-dark&mode=dark" alt="ChuBoyax's Activity Graph" />
+  <img height="280" src="https://www.gitskins.com/api/section/heatmap?username=ChuBoyax&theme=github-dark&mode=dark" alt="ChuBoyax's Activity Graph" />
 </p>
 
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/php.svg" alt="PHP" title="PHP" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/dart.svg" alt="Dart" title="Dart" width="48" height="48" />
+</p>
 
 > ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/threedotjs/white" alt="Three.js" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/threejs.svg" alt="Three.js" title="Three.js" width="48" height="48" />
+</p>
 
 > ## Mobile
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/expo/white" alt="Expo" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/apple/white" alt="iOS" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/icons/react.svg" alt="React Native" title="React Native" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/expo.svg" alt="Expo" title="Expo" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/android.svg" alt="Android" title="Android" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/apple.svg" alt="iOS" title="iOS" width="48" height="48" />
+</p>
 
 > ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/filament/FDAE4B" alt="Filament" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/icons/laravel.svg" alt="Laravel" title="Laravel" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/filament.svg" alt="Filament" title="Filament" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="48" height="48" />
+</p>
 
 > ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/sqlite.svg" alt="SQLite" title="SQLite" width="48" height="48" />
+</p>
 
 > ## Tools & Deployment
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg" alt="WordPress" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/cpanel/FF6C2C" alt="cPanel" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/wordpress.svg" alt="WordPress" title="WordPress" width="48" height="48" />&nbsp;
+  <img src="./assets/icons/cpanel.svg" alt="cPanel" title="cPanel" width="48" height="48" />
+</p>
 
 ## 🧭 How I Work
 
@@ -73,8 +105,11 @@ What I care about is simple: interfaces that feel obvious, APIs that do not surp
 > **Leave it readable.** Clever code is a loan, and someone always pays it back.
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/boyet-dedal-936484359/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dedalboyet16@gmail.com&amp;su=Connecting%20with%20Boyet" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://github.com/ChuBoyax" target="_blank"><img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/boyet-dedal-936484359/"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="mailto:dedalboyet16@gmail.com"><img src="./assets/icons/gmail.svg" alt="Email" title="Email" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/ChuBoyax"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="40" height="40" /></a>
+</p>
 
 <p align="center"><sub>Open to freelance projects and full-time roles &#183; I usually reply within a day</sub></p>
-
-<p align="center"><sub>Boyet A. Dedal · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
