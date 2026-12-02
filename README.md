@@ -40,10 +40,10 @@ What I care about is simple: interfaces that feel obvious, APIs that do not surp
   <img src="https://streak-stats.demolab.com/?user=ChuBoyax&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ChuBoyax's GitHub Streak" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ChuBoyax&theme=github-dark&mode=dark" alt="ChuBoyax's GitHub Stats" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChuBoyax&theme=github_dark" alt="ChuBoyax's Contribution Activity" />
 </p>
 <p align="center">
-  <img height="280" src="https://www.gitskins.com/api/section/heatmap?username=ChuBoyax&theme=github-dark&mode=dark" alt="ChuBoyax's Activity Graph" />
+  <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ChuBoyax&theme=github_dark" alt="ChuBoyax's GitHub Stats" />
 </p>
 
 ## 🛠️ Languages & Tools
