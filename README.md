@@ -16,11 +16,11 @@ I started on the web with HTML, CSS, and the kind of PHP you write before you kn
 
 What I care about is simple: interfaces that feel obvious, APIs that do not surprise you, and code the next person can read without a map. That next person is usually me, six months later. I am still learning constantly, mostly by shipping, breaking things, and fixing them properly the second time.
 
-- 🔨 **Building:** Cross-platform mobile apps with React Native + Expo, backed by Laravel APIs
-- 🌱 **Learning:** Deeper TypeScript, offline-first patterns, and release workflows for the app stores
-- 💬 **Ask me about:** Laravel + Filament, React, or getting an Expo build onto a real device
-- 🤝 **Open to:** Freelance projects and full-time roles — web, mobile, or both
-- 📫 **Reach me:** [dedalboyet16@gmail.com](mailto:dedalboyet16@gmail.com)
+- **Building:** Cross-platform mobile apps with React Native + Expo, backed by Laravel APIs
+- **Learning:** Deeper TypeScript, offline-first patterns, and release workflows for the app stores
+- **Ask me about:** Laravel + Filament, React, or getting an Expo build onto a real device
+- **Open to:** Freelance projects and full-time roles — web, mobile, or both
+- **Reach me:** [dedalboyet16@gmail.com](mailto:dedalboyet16@gmail.com)
 
 ## 🚀 Selected Work
 
